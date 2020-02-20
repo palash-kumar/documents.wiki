@@ -1,2 +1,2 @@
 Welcome to the documents wiki!
-![](HSV Color wheel)
+![HSV color wheel](images/computerVision/HSV_color_wheel.png)
